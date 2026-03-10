@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ManishRai_Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: white;
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            width: 100%;
+            background-color: #000;
+            padding: 15px;
+        }
+
+        header a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        header a:hover {
+            color: cyan;
+        }
+
+        .content {
+            padding: 100px 20px 60px 20px;
+            /* add spacing between sections */
+            margin-bottom: 120px;
+        }
+
+        /* Cards */
+        .cards {
+            text-align: center;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .card:hover {
+            background-color: #333;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: darkgreen;
+        }
+
+        /* Animated Text */
+        .animated-text {
+            position: fixed;
+            font-size: 20px;
+            color: rgba(0, 255, 255, 0.1);
+            top: 50%;
+            left: -200px;
+            animation: animate 8s linear infinite;
+        }
+
+        @keyframes animate {
+            from { left: -200px; }
+            to { left: 1400px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="animated-text">Python</div>
+
+    <header>
+        <b>Manish Rai</b> |
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </header>
+
+    <div id="home" class="content">
+        <img src="https://images.timesnownews.com/photo/msid-153527353/153527353.jpg" alt="Profile Photo" width="150" height="150" style="border-radius: 50%;">
+        <br><br><br>
+        <p><b style="font-size: 30px;">Manish Rai</b></p>
+        <br>
+        <p>Student • Code Learner • Developer</p>
+        <br>
+        <p>Email: manish2014rai@gmail.com</p>
+        <br>
+        <p>Phone: +9779703462204</p>
+        <br>
+        <p>Location: Kathmandu, Nepal</p>
+    </div>
+
+    <div id="about" class="content">
+        <h2>About Me</h2>
+        <br>
+        <p>
+            I am a passionate IT student from NCMT College who enjoys creating clean and simple websites.
+            I love learning new technologies and improving my coding skills.
+            
+        </p>
+    </div>
+
+    <div id="skills" class="content">
+        <h2>Skills</h2>
+        <br>
+        <div class="cards">
+            <div class="card">
+                <b>Frontend</b>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Responsive Design</li>
+                </ul>
+            </div>
+            <div class="card">
+                <b>Programming</b>
+                <ul>
+                    <li>C</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                </ul>
+            </div>
+            <div class="card">
+                <b>Tools</b>
+                <ul>
+                    <li>C++</li>
+                    <li>GitHub</li>
+                    <li>VS Code</li>
+                </ul>
+            </div>
+            <div class="card">
+                <b>Database</b>
+                <ul>
+                    <li>MySQL</li>
+                    <li>PHP</li>
+                    <li>MsExcel</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="projects" class="content">
+        <h2>Projects</h2>
+        <br>
+        <div class="cards">
+            <div class="card">
+                <b>Portfolio Website</b>
+                <p>A personal website created using HTML and CSS.</p>
+            </div>
+            <div class="card">
+                <b>Student Management System</b>
+                <p>A simple C program to manage student records.</p>
+            </div>
+            <div class="card">
+                <b>Weather App</b>
+                <p>A basic weather app using JavaScript.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="content">
+        <h2>Contact Me</h2>
+        <a class="btn" href="https://wa.me/+9779808533350">Chat with me on WhatsApp</a>
+        <br><br>
+        <p>Email: <a href="mailto:manish2014rai@gmail.com" style="color:cyan;">manish2014rai@gmail.com</a></p>
+    </div>
+
+</body>
+</html>
